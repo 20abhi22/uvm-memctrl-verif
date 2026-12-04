@@ -1,0 +1,8 @@
+*.log
+*.vcd
+*.wlf
+csrc/
+simv*
+xcelium.d/
+work/
+__pycache__/
